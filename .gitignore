@@ -1,0 +1,13 @@
+.DS_Store
+.build/
+build/
+History/
+*.log
+*.dmg
+*.zip
+*.key
+*.p12
+*.cer
+*.certSigningRequest
+layout.json
+PROGRESS.md
