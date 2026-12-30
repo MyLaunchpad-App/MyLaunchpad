@@ -6,6 +6,8 @@
 
 > 软件界面目前只有简体中文。
 
+https://github.com/user-attachments/assets/cf2dc942-dcbd-4117-8476-db094994ac82
+
 ![全屏图标墙](screenshots/home.jpg)
 
 ![打开文件夹](screenshots/folder.jpg)

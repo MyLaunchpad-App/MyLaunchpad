@@ -6,6 +6,8 @@ A native macOS app launcher that brings back the classic full-screen icon grid, 
 
 > The app interface is currently in Simplified Chinese only.
 
+https://github.com/user-attachments/assets/cf2dc942-dcbd-4117-8476-db094994ac82
+
 ![Full-screen icon grid](screenshots/home.jpg)
 
 ![Open folder](screenshots/folder.jpg)
